@@ -189,12 +189,12 @@
       "case_key": "square/okhttp/980/979",
       "repo": "square/okhttp",
       "issue": "https://github.com/square/okhttp/issues/979",
-      "pull": null,
-      "title": null,
-      "base_sha": null,
-      "fix_sha": null,
-      "folder": null,
-      "status": "incomplete_attachment"
+      "pull": "https://github.com/square/okhttp/pull/980",
+      "title": "SpdyTransport sets the wrong protocol",
+      "base_sha": "0766369844b26f64fc2e8d551ee8b5b00aa3fd87",
+      "fix_sha": "9a35caf73356aa9a0142f5c5a0c50fde60d6ae02",
+      "folder": "163-pr-980-issue-979-buggy-07663698",
+      "status": "downloaded"
     }
   ]
 }
